@@ -28,21 +28,21 @@ $alerts = $data['alerts'] ?? [];
         <div class="card activities-section loading">
             <div class="section-header"><i class="fas fa-bolt"></i> Actions rapides</div>
             <div class="timeline">
-                <a href="<?= BASE_URL ?>admin/create-user" class="timeline-item timeline-button">
+                <a href="<?= BASE_URL ?>utilisateurs/ajouter" class="timeline-item timeline-button">
                     <div class="timeline-icon request"><i class="fas fa-user-plus"></i></div>
                     <div class="timeline-content">
                         <h4>Créer utilisateur</h4>
                         <p>Ajouter un nouvel utilisateur au système</p>
                     </div>
                 </a>
-                <a href="<?= BASE_URL ?>admin/add-equipment" class="timeline-item timeline-button">
+                <a href="<?= BASE_URL ?>equipements/ajouter" class="timeline-item timeline-button">
                     <div class="timeline-icon addEquipent"><i class="fas fa-desktop"></i></div>
                     <div class="timeline-content">
                         <h4>Ajouter matériel</h4>
                         <p>Enregistrer un nouvel équipement dans l'inventaire</p>
                     </div>
                 </a>
-                <a href="<?= BASE_URL ?>admin/quick-report" class="timeline-item timeline-button">
+                <a href="#quick-report" class="timeline-item timeline-button">
                     <div class="timeline-icon claim"><i class="fas fa-chart-bar"></i></div>
                     <div class="timeline-content">
                         <h4>Rapport rapide</h4>
@@ -54,7 +54,7 @@ $alerts = $data['alerts'] ?? [];
     </div>
 
     <!-- Side by Side Chart & Alerts -->
-    <div class="side-by-side-container">
+    <div class="side-by-side-container" id="quick-report">
         <div class="card loading">
             <div class="section-header"><i class="fas fa-chart-pie"></i> Répartition des types de réclamation</div>
             <div class="chart-container">
